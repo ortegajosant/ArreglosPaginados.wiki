@@ -17,11 +17,11 @@ Se extraen los números del archivo .txt descrito por el usuario y se escriben e
 
 ## Soluciones:
 * Para la implementación del algoritmo de paginación se utilizó el algoritmo LRU. Adaptado a la clase PagedArray.
-* 
+* Se escriben archivos binarios donde se guardan las páginas con los numeros enteros.
 
 ## Concusión:
 * Se logró realizar la paginación.
-* Se puede sobrecargar el operador de indexación para que funcione en la clase PagedArray
+* Se puede sobrecargar el operador de indexación para que funcione en la clase PagedArray.
  
 ## Bibliografía:
 http://www.cplusplus.com/reference/cstdio/fwrite/
