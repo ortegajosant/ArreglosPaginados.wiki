@@ -10,7 +10,7 @@ Ordenar una gran cantidad de números separados por comas ubicados en un archivo
 Se extraen los números del archivo .txt descrito por el usuario y se escriben en un archivo binario con el que será más fácil acceder a los bloques de enteros con los que se se trabajará para realizar la paginación.
 
 ### Diagrama de clases:
-
+![imagen1](https://github.com/ortegajosant/ArreglosPaginados/blob/master/Images/diagrama.png?raw=true)
 ## Problemas encontrados:
 * Adaptar el algoritmo de paginación con la solicitud de páginas en el PagedArray.
 * Escribir de nuevo el bloque de números en el archivo binario para la sustitución.
