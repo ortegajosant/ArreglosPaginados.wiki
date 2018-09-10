@@ -11,8 +11,6 @@ Se extraen los números del archivo .txt descrito por el usuario y se escriben e
 
 ### Diagrama de clases:
 
-### Diagramas de secuencia:
-
 ## Problemas encontrados:
 * Adaptar el algoritmo de paginación con la solicitud de páginas en el PagedArray.
 * Escribir de nuevo el bloque de números en el archivo binario para la sustitución.
